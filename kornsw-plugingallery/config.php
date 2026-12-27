@@ -19,6 +19,7 @@ if (!defined('ABSPATH')) {
  */
 return [
   'https://github.com/KornSW/WP-PluginGallery',
+  'https://github.com/KornSW/SmartBroker.G2',
   'https://github.com/KornSW/WP-SimpleRedirect',
   'https://github.com/KornSW/WP-MemberSystem',
   'https://github.com/KornSW/WP-AuthTokenHandling',
