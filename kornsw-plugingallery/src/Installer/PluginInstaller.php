@@ -103,7 +103,7 @@ final class PluginInstaller {
       foreach ($plugins as $file => $data) {
         $installedHomepage = untrailingslashit(strtolower((string) ($data['PluginURI'] ?? '')));
         $installedName = strtolower(trim((string) ($data['Name'] ?? '')));
-        if (($homepage !== '' && $installedHomepage === $homepage) || ($name !== '' && $installedName === $name)) {
+        if (($name !== '' && $installedName === $name) || ($slug === '' && $homepage !== '' && $installedHomepage === $homepage)) {
           $matchedFile = (string) $file;
           break;
         }
