@@ -1,13 +1,13 @@
 {
-  "currentVersionWithSuffix": "1.3.1",
+  "currentVersionWithSuffix": "1.3.2",
   "releaseType": "",
-  "currentVersion": "1.3.1",
+  "currentVersion": "1.3.2",
   "currentMajor": 1,
   "currentMinor": 3,
-  "currentFix": 1,
-  "previousVersion": "1.3.0",
+  "currentFix": 2,
+  "previousVersion": "1.3.1",
   "changeGrade": "fix",
-  "versionTimeInfo": "18:45:56",
+  "versionTimeInfo": "19:11:12",
   "versionDateInfo": "2026-12-27",
-  "versionNotes": "- Fix sibling plugin installed-state matching in multi-plugin repositories\n"
+  "versionNotes": "- Add SmartBroker.G2 to explicit gallery favorites\n"
 }

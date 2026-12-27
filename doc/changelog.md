@@ -4,6 +4,11 @@
 
 *(none)*
 
+## v 1.3.2
+released **2026-12-27**, including:
+ - Add SmartBroker.G2 to explicit gallery favorites
+
+
 ## v 1.3.1
 released **2026-12-27**, including:
  - Fix sibling plugin installed-state matching in multi-plugin repositories
