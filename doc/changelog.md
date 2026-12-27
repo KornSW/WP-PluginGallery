@@ -4,6 +4,11 @@
 
 *(none)*
 
+## v 1.3.1
+released **2026-12-27**, including:
+ - Fix sibling plugin installed-state matching in multi-plugin repositories
+
+
 ## v 1.3.0
 released **2026-11-24**, including:
  - **New Feature:** private WP-* Repositories der Favoriten-Autoren werden automatisch angezeigt, wenn der Token sie lesen kann
